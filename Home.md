@@ -8,7 +8,7 @@ Each row, excluding the header, represent one participant.
 ***
 > k_d_dn = ((k_a_d1 - k_b_d1) + (k_a_d2 - k_b_d2) + (k_a_d3 - k_b_d3))/3
 ***
-<br/>**n** can be either 1 (measured in the first day), 2 (measured in the second day) or 3 (measured in the third day)
+**n** can be either 1 (measured in the first day), 2 (measured in the second day) or 3 (measured in the third day)
 ### How to read the column _mean_arousal_?
 (a_d_d1 + a_d_d2 + a_d_d3)/3
 ### How to read the column _mean_valence_?
